@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pathfinding Visualizer</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<h1>Pathfinding Visualizer</h1>
+
+<div class="controls">
+
+Algorithm:
+
+<select id="algorithm">
+
+<option value="bfs">BFS (Shortest Steps)</option>
+<option value="dfs">DFS (Exploration)</option>
+<option value="dijkstra">Dijkstra (Shortest Distance)</option>
+<option value="astar">A* (Fastest Optimal)</option>
+<option value="greedy">Greedy Best First</option>
+<option value="tsp">Travelling Salesman</option>
+
+</select>
+
+<button onclick="runAlgorithm()">Run Algorithm</button>
+
+<button onclick="clearGrid()">Clear Grid</button>
+
+<button onclick="generateMaze()">Generate Maze</button>
+
+<button onclick="compareAlgorithms()">Compare Algorithms</button>
+
+<br><br>
+
+Speed:
+
+<input type="range" id="speed" min="5" max="100" value="20">
+
+</div>
+
+<br>
+
+<div class="grid-container">
+<canvas id="grid"></canvas>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/animation.js"></script>
+<script src="js/grid.js"></script>
+
+</body>
+
+</html>
